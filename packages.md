@@ -1,4 +1,3 @@
-# Packages
 
 This library is split into a few packages so you can reference only what you need.
 

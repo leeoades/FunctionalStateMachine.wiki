@@ -1,4 +1,3 @@
-# Static Analysis for State Machine Configuration
 
 The FunctionalStateMachine library includes comprehensive static analysis to detect common configuration mistakes and anti-patterns during state machine building. Analysis runs automatically when calling `.Build()` and validates the configuration before the state machine is created.
 

@@ -1,4 +1,3 @@
-# Mermaid Diagram Generation
 
 Use the diagrams source generator to emit a Mermaid flowchart from your builder method.
 

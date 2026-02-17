@@ -1,4 +1,3 @@
-# Execute Steps and Multiple Commands
 
 Execute steps let you emit one or more commands during a transition. Commands can access state, data, and trigger information, and you can chain multiple execute steps to emit several commands in sequence.
 
@@ -484,6 +483,6 @@ Use `ModifyData` for data changes. Execute should only create commands.
 
 ## Next Steps
 
-- Combine with [Entry/Exit Commands](entry-exit) for lifecycle actions
-- Use [ModifyData](state-data) to update data before executing commands
-- See [Conditional Steps](conditional-steps) for branching within execute steps
+- Combine with [Entry/Exit Commands](Entry-and-Exit-Commands) for lifecycle actions
+- Use [ModifyData](State-Data-and-ModifyData) to update data before executing commands
+- See [Conditional Steps](Conditional-Steps) for branching within execute steps

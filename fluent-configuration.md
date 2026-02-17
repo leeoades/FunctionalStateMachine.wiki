@@ -1,4 +1,3 @@
-# Fluent Configuration
 
 The fluent builder API lets you express state machine behavior in a readable, chainable syntax. Configuration is validated when you call `.Build()`, catching errors before runtime.
 
@@ -226,6 +225,6 @@ var (newState, commands) = machine.Fire(new DoorTrigger.InsertKey(), DoorState.L
 
 ## Next Steps
 
-- Add business logic with [Guards](guards)
-- Attach data to states with [State Data](state-data)
-- Run actions on state entry/exit with [Entry/Exit Commands](entry-exit)
+- Add business logic with [Guards](Guards-and-Conditional-Flows)
+- Attach data to states with [State Data](State-Data-and-ModifyData)
+- Run actions on state entry/exit with [Entry/Exit Commands](Entry-and-Exit-Commands)

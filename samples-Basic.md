@@ -1,4 +1,3 @@
-# Basic State Machine Samples
 
 A collection of four simple, self-contained examples demonstrating core FunctionalStateMachine features. Each sample is defined in a single file and includes unit tests showing how to use the state machine.
 

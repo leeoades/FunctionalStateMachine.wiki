@@ -1,4 +1,3 @@
-# Command Runners
 
 Command runners are an optional layer that dispatches commands using DI. They are useful when you want to keep the state machine pure but still have a structured way to execute commands.
 

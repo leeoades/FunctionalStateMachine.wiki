@@ -1,4 +1,3 @@
-# Functional State Machine
 
 **A persistence-friendly state machine for .NET that returns commands instead of executing side effects.**
 
@@ -117,7 +116,7 @@ var machine = StateMachine<PaymentState, PaymentTrigger, PaymentData, PaymentCom
 
 **Benefits:** Pure transitions, easy testing, deterministic replay, natural audit trails.
 
-➡️ **Learn more:** [Commands vs Side Effects](commands-vs-effects)
+➡️ **Learn more:** [Commands vs Side Effects](Commands-Instead-of-Side-Effects)
 
 ### Packages
 
@@ -127,7 +126,7 @@ Choose only what you need:
 - **`FunctionalStateMachine.CommandRunner`** — Optional DI-based command dispatcher
 - **`FunctionalStateMachine.Diagrams`** — Optional build-time Mermaid diagram generator
 
-➡️ **Learn more:** [Package Guide](packages)
+➡️ **Learn more:** [Package Guide](Packages)
 
 ---
 
@@ -149,7 +148,7 @@ var machine = StateMachine<OrderState, OrderTrigger, OrderCommand>.Create()
     .Build(); // ✅ Validates: all states reachable, no orphaned states
 ```
 
-➡️ **Learn more:** [Fluent Configuration](fluent-configuration)
+➡️ **Learn more:** [Fluent Configuration](Fluent-Configuration)
 
 ---
 
@@ -178,7 +177,7 @@ var (newState, newData, commands) = machine.Fire(
 // newData.Score == 100
 ```
 
-➡️ **Learn more:** [State Data and ModifyData](state-data)
+➡️ **Learn more:** [State Data and ModifyData](State-Data-and-ModifyData)
 
 ---
 
@@ -205,7 +204,7 @@ var machine = StateMachine<OrderState, OrderTrigger, OrderData, OrderCommand>.Cr
 
 **First matching guard wins.** If no guard matches, the trigger is unhandled.
 
-➡️ **Learn more:** [Guards and Conditional Flows](guards)
+➡️ **Learn more:** [Guards and Conditional Flows](Guards-and-Conditional-Flows)
 
 ---
 
@@ -231,7 +230,7 @@ var machine = StateMachine<ATMState, ATMTrigger, ATMData, ATMCommand>.Create()
     .Build();
 ```
 
-➡️ **Learn more:** [Conditional Steps](conditional-steps)
+➡️ **Learn more:** [Conditional Steps](Conditional-Steps)
 
 ---
 
@@ -251,7 +250,7 @@ var machine = StateMachine<SessionState, SessionTrigger, SessionData, SessionCom
 
 Entry/exit commands run *only* when the state actually changes, not on internal transitions.
 
-➡️ **Learn more:** [Entry and Exit Commands](entry-exit)
+➡️ **Learn more:** [Entry and Exit Commands](Entry-and-Exit-Commands)
 
 ---
 
@@ -272,7 +271,7 @@ var machine = StateMachine<OrderState, OrderTrigger, OrderData, OrderCommand>.Cr
 
 Commands are collected and returned in order. Your application executes them sequentially or in parallel.
 
-➡️ **Learn more:** [Execute Steps and Multiple Commands](execute-steps)
+➡️ **Learn more:** [Execute Steps and Multiple Commands](Execute-Steps-and-Multiple-Commands)
 
 ---
 
@@ -292,7 +291,7 @@ var machine = StateMachine<ServerState, ServerTrigger, ServerData, ServerCommand
 
 **Internal transitions skip entry/exit actions** because the state doesn't change.
 
-➡️ **Learn more:** [Internal Transitions](internal-transitions)
+➡️ **Learn more:** [Internal Transitions](Internal-Transitions)
 
 ---
 
@@ -318,7 +317,7 @@ var (state, data, commands) = machine.Start(new AppData(ConfigLoaded: true));
 // state == AppState.Ready
 ```
 
-➡️ **Learn more:** [Immediate Transitions](immediate-transitions)
+➡️ **Learn more:** [Immediate Transitions](Immediate-Transitions)
 
 ---
 
@@ -345,7 +344,7 @@ var machine = StateMachine<ConnectionState, ConnectionTrigger, ConnectionCommand
 
 **Parent transitions take precedence** if both parent and child handle the same trigger.
 
-➡️ **Learn more:** [Hierarchical States](hierarchical-states)
+➡️ **Learn more:** [Hierarchical States](Hierarchical-States)
 
 ---
 
@@ -366,7 +365,7 @@ var machine = StateMachine<State, Trigger, Data, Command>.Create()
 
 **Unhandled triggers throw an exception by default.** Use `.OnUnhandled()` to customize behavior.
 
-➡️ **Learn more:** [Ignore and Unhandled Triggers](ignore-unhandled)
+➡️ **Learn more:** [Ignore and Unhandled Triggers](Ignore-and-Unhandled-Triggers)
 
 ---
 
@@ -386,7 +385,7 @@ var machine = StateMachine<LightState, LightTrigger, LightCommand>.Create()
 var (newState, commands) = machine.Fire(new LightTrigger.Toggle(), LightState.Off);
 ```
 
-➡️ **Learn more:** [No-Data Builder](no-data)
+➡️ **Learn more:** [No-Data Builder](No-Data-Builder)
 
 ---
 
@@ -403,7 +402,7 @@ Detect configuration errors at build time:
 
 Analysis runs automatically when you call `.Build()`. All issues are reported before the state machine is created.
 
-➡️ **Learn more:** [Static Analysis](static-analysis)
+➡️ **Learn more:** [Static Analysis](Static-Analysis-for-State-Machine-Configuration)
 
 ---
 
@@ -428,7 +427,7 @@ public static StateMachine<OrderState, OrderTrigger, OrderCommand> Build()
 
 **Diagrams update automatically** whenever you change the state machine. Perfect for documentation and PRs.
 
-➡️ **Learn more:** [Mermaid Diagram Generation](diagrams)
+➡️ **Learn more:** [Mermaid Diagram Generation](Mermaid-Diagram-Generation)
 
 ---
 
@@ -457,7 +456,7 @@ await dispatcher.RunAsync(commands);
 
 **Zero reflection.** The dispatcher is source-generated for maximum performance.
 
-➡️ **Learn more:** [Command Runners](command-runners)
+➡️ **Learn more:** [Command Runners](Command-Runners)
 
 ---
 

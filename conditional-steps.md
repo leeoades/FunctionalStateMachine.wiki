@@ -1,4 +1,3 @@
-# Conditional Steps (If / ElseIf / Else)
 
 Conditional steps let you branch within a single trigger's action, executing different commands, data modifications, or state transitions based on a predicate. This provides fine-grained control within a transition without creating multiple guarded transitions.
 
@@ -205,6 +204,6 @@ If your If/ElseIf chain is very long, consider refactoring.
 
 ## Next Steps
 
-- Compare with [Guards](guards) to understand when to use each approach
-- Combine with [ModifyData](state-data) for conditional data updates
-- Use with [Execute Steps](execute-steps) for conditional command emission
+- Compare with [Guards](Guards-and-Conditional-Flows) to understand when to use each approach
+- Combine with [ModifyData](State-Data-and-ModifyData) for conditional data updates
+- Use with [Execute Steps](Execute-Steps-and-Multiple-Commands) for conditional command emission

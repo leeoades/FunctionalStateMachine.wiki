@@ -1,4 +1,3 @@
-# No-Data Builder
 
 When your state machine doesn't need to track data, use the no-data builder to keep your configuration simpler. You get all the same features—guards, commands, hierarchies—without the data type parameter.
 
@@ -457,6 +456,6 @@ StateMachine<Screen, NavigationTrigger, NavigationCommand>.Create()
 
 ## Next Steps
 
-- Compare with [State Data](state-data) to understand when data is useful
-- See [Guards](guards) for state and trigger-based guards
-- Learn about [Execute Steps](execute-steps) for emitting commands without data
+- Compare with [State Data](State-Data-and-ModifyData) to understand when data is useful
+- See [Guards](Guards-and-Conditional-Flows) for state and trigger-based guards
+- Learn about [Execute Steps](Execute-Steps-and-Multiple-Commands) for emitting commands without data

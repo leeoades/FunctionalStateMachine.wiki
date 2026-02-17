@@ -1,4 +1,3 @@
-# Hierarchical States
 
 Hierarchical states let you model parent/child relationships where parent transitions apply to all child states, and parents choose which child state to enter by default. This reduces duplication and better represents real-world state structures.
 
@@ -540,6 +539,6 @@ Two levels is usually enough. Deeper hierarchies get complex.
 
 ## Next Steps
 
-- Use with [Entry/Exit Commands](entry-exit) to understand how entry/exit work in hierarchies
-- Combine with [Guards](guards) for conditional parent transitions
-- See [Internal Transitions](internal-transitions) which children can have without affecting parent
+- Use with [Entry/Exit Commands](Entry-and-Exit-Commands) to understand how entry/exit work in hierarchies
+- Combine with [Guards](Guards-and-Conditional-Flows) for conditional parent transitions
+- See [Internal Transitions](Internal-Transitions) which children can have without affecting parent

@@ -1,4 +1,3 @@
-# Guards and Conditional Flows
 
 Guards let you choose between multiple transitions for the same trigger based on state, data, or trigger properties. They encode business rules directly in your transitions.
 
@@ -225,7 +224,7 @@ Use when you need all three pieces of information.
     .TransitionTo(State.Complete)       // Both paths go to Complete
 ```
 
-See [Conditional Steps](conditional-steps) for more details on If/ElseIf/Else.
+See [Conditional Steps](Conditional-Steps) for more details on If/ElseIf/Else.
 
 ---
 
@@ -377,6 +376,6 @@ An unguarded transition matches everything, making subsequent transitions for th
 
 ## Next Steps
 
-- Combine guards with [Conditional Steps](conditional-steps) for complex branching
-- Learn about [State Data](state-data) to understand what guards can inspect
-- See [Execute Steps](execute-steps) for emitting commands after guard evaluation
+- Combine guards with [Conditional Steps](Conditional-Steps) for complex branching
+- Learn about [State Data](State-Data-and-ModifyData) to understand what guards can inspect
+- See [Execute Steps](Execute-Steps-and-Multiple-Commands) for emitting commands after guard evaluation

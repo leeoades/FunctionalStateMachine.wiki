@@ -1,4 +1,3 @@
-# Stock Purchaser Actor Sample
 
 Console app demonstrating the actor-model flow with the FunctionalStateMachine library. Each stock symbol acts as an actor id: state and data are loaded from storage, a trigger is fired, the new state/data are persisted, and commands are executed.
 

@@ -1,4 +1,3 @@
-# Internal Transitions
 
 Internal transitions let you handle triggers without changing state. When you omit `TransitionTo()`, the state machine stays in the current state, skipping entry and exit commands while still allowing data updates and command execution.
 
@@ -454,6 +453,6 @@ If an event logically means "leave and re-enter", use `.TransitionTo(sameState)`
 
 ## Next Steps
 
-- Learn about [Entry and Exit Commands](entry-exit) to understand what gets skipped
-- See [Execute Steps](execute-steps) for emitting commands in transitions
-- Compare with [Hierarchical States](hierarchical-states) where substates can have internal transitions
+- Learn about [Entry and Exit Commands](Entry-and-Exit-Commands) to understand what gets skipped
+- See [Execute Steps](Execute-Steps-and-Multiple-Commands) for emitting commands in transitions
+- Compare with [Hierarchical States](Hierarchical-States) where substates can have internal transitions

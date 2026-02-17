@@ -1,4 +1,3 @@
-# Ignore and Unhandled Triggers
 
 Control how your state machine handles triggers that aren't explicitly configured. You can explicitly ignore specific triggers in certain states, or define global behavior for all unhandled triggers.
 
@@ -438,6 +437,6 @@ If most states ignore a trigger, maybe it's not a good trigger.
 
 ## Next Steps
 
-- See [Fluent Configuration](fluent-configuration) for validation that catches missing triggers
-- Use with [Hierarchical States](hierarchical-states) where parent can handle unhandled child triggers
-- Combine with [Execute Steps](execute-steps) for sophisticated unhandled handlers
+- See [Fluent Configuration](Fluent-Configuration) for validation that catches missing triggers
+- Use with [Hierarchical States](Hierarchical-States) where parent can handle unhandled child triggers
+- Combine with [Execute Steps](Execute-Steps-and-Multiple-Commands) for sophisticated unhandled handlers

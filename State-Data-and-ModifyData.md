@@ -1,4 +1,3 @@
-# State Data and ModifyData
 
 State machines can carry data alongside the current state, allowing you to track information that evolves through transitions. The `ModifyData` method updates this data immutably during transitions.
 
@@ -467,6 +466,6 @@ Always return new data instances. Never modify existing data objects.
 
 ## Next Steps
 
-- Use data in [Guards](guards) to make decisions based on data values
-- Combine with [Conditional Steps](conditional-steps) for complex data transformations
-- See [Execute Steps](execute-steps) to emit commands using updated data
+- Use data in [Guards](Guards-and-Conditional-Flows) to make decisions based on data values
+- Combine with [Conditional Steps](Conditional-Steps) for complex data transformations
+- See [Execute Steps](Execute-Steps-and-Multiple-Commands) to emit commands using updated data

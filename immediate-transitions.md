@@ -1,4 +1,3 @@
-# Immediate Transitions
 
 Immediate transitions automatically advance from a state without waiting for a trigger. As soon as the state is entered, the machine evaluates immediate transition guards and moves to the next state if conditions are met.
 
@@ -507,6 +506,6 @@ Not every state needs an immediate transition. Use triggers for external events.
 
 ## Next Steps
 
-- Combine with [Guards](guards) to understand condition evaluation
-- See [Hierarchical States](hierarchical-states) where substates can have immediate transitions
-- Learn about [Entry/Exit Commands](entry-exit) that run during immediate transitions
+- Combine with [Guards](Guards-and-Conditional-Flows) to understand condition evaluation
+- See [Hierarchical States](Hierarchical-States) where substates can have immediate transitions
+- Learn about [Entry/Exit Commands](Entry-and-Exit-Commands) that run during immediate transitions

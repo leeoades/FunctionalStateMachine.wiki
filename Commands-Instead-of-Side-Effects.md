@@ -1,4 +1,3 @@
-# Commands Instead of Side Effects
 
 The state machine returns commands that describe what should happen next. Your application decides how and when to execute them.
 

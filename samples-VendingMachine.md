@@ -1,4 +1,3 @@
-# Vending Machine State Machine Sample
 
 A complete, interactive vending machine simulator demonstrating the FunctionalStateMachine library with dependency injection, multiple command handlers, and complex state transitions.
 
